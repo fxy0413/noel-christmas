@@ -6,12 +6,12 @@
   <meta name="theme-color" content="#030b1b">
   <meta name="description" content="在雪山与星湖之间，点亮一棵属于你的圣诞树。">
   <title>Noël · 星夜圣诞</title>
-  <link rel="icon" href="crystal.svg">
-  <link rel="stylesheet" href="noel.css">
-  <script src="particles.js" defer></script>
-  <script src="lake.js" defer></script>
-  <script src="hands.js" defer></script>
-  <script src="noel.js" defer></script>
+  <link rel="icon" href="assets/images/crystal.svg">
+  <link rel="stylesheet" href="src/css/style.css">
+  <script src="src/js/particles.js" defer></script>
+  <script src="src/js/scene.js" defer></script>
+  <script src="src/js/hands.js" defer></script>
+  <script src="src/js/app.js" defer></script>
 </head>
 <body>
 <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -40,7 +40,7 @@
 
 <main id="night">
   <div id="backdrop" aria-hidden="true">
-    <img id="fjord" src="fjord.webp" alt="" fetchpriority="high">
+    <img id="fjord" src="assets/images/fjord.webp" alt="" fetchpriority="high">
     <canvas id="sky"></canvas>
   </div>
   <canvas id="lights" aria-hidden="true"></canvas>
@@ -60,7 +60,7 @@
   </header>
 
   <section class="greeting" aria-label="圣诞祝福">
-    <h1 lang="en"><img id="lettering" width="3440" height="1555" src="lettering.svg" alt="Merry Christmas"></h1>
+    <h1 lang="en"><img id="lettering" width="3440" height="1555" src="assets/images/lettering.svg" alt="Merry Christmas"></h1>
     <p id="wish"></p>
   </section>
 
@@ -83,7 +83,7 @@
   </button>
   <div id="cursor" hidden aria-hidden="true"></div>
   <div id="countdown" aria-live="polite"></div>
-  <audio id="score" src="nocturne.mp3" preload="auto" autoplay loop></audio>
+  <audio id="score" src="assets/audio/nocturne.mp3" preload="auto" autoplay loop></audio>
 </main>
 
 <dialog id="editor" aria-labelledby="letter-title">

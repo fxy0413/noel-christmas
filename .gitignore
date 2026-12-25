@@ -1,0 +1,12 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local editors
+.idea/
+.vscode/
+*.swp
+
+# Local server and test output
+*.log
+__pycache__/

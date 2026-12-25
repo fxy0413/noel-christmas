@@ -7,7 +7,7 @@ async function createHandTracker(){
   async function read(name){
     const node=document.getElementById(name);
     if(!node){
-      const file=await fetch(name);
+      const file=await fetch('vendor/mediapipe/'+name);
       if(!file.ok)throw Error('Missing hand tracker files');
       return new Uint8Array(await file.arrayBuffer());
     }
